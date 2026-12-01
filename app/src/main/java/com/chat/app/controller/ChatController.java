@@ -13,7 +13,7 @@ public class ChatController {
         public ChatMessage sendMessage(ChatMessage message){
             return message;
     }
-    @GetMapping("chat")
+    @GetMapping("/")
     public String chat(){
         return "chat";
     }
